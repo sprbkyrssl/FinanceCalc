@@ -1,0 +1,9 @@
+# Personal financial exports and local secrets
+finance-ai-backup-*.json
+*.env
+.env.*
+*.pem
+*.key
+.openai/
+node_modules/
+.DS_Store
